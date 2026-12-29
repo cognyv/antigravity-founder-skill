@@ -1,0 +1,18 @@
+{
+  "name": "founder-skill",
+  "displayName": "Founder Skill",
+  "version": "1.0.0",
+  "description": "Eleven Antigravity skills that test a business before you launch it: a 3-lens board of directors (with optional /council bridge), competitor scout, 100-buyer consumer panel via run_workflow, Van Westendorp pricing, offer architect, CFO unit economics, marketing, brand, ops, launch, and business plan compiler.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/founder-board Test my business idea: a specialty matcha cafe in Toronto selling $6.50 iced matcha lattes",
+    "/founder-consumer --quick Run a 20-buyer consumer panel on my product pitch to surface objections and price sensitivity",
+    "/founder-cfo Build unit economics, break-even, year-1 ramp, and cash needed for my business"
+  ],
+  "author": {
+    "name": "Cognyv",
+    "url": "https://github.com/cognyv"
+  },
+  "homepage": "https://github.com/cognyv/antigravity-founder-skill",
+  "repository": "https://github.com/cognyv/antigravity-founder-skill"
+}
